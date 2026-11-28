@@ -1,2 +1,90 @@
-/* extra styles */
-html{scroll-behavior:smooth}
+/* extra styles, things the main style.css does not have */
+
+
+/* hero section (these were inline styles in the design) */
+
+.hero-dots {
+  background-image: radial-gradient(circle, currentColor 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.ring-one {
+  animation-duration: 30s;
+}
+
+.ring-two {
+  animation-duration: 20s;
+  animation-direction: reverse;
+}
+
+.float-badge-1 {
+  animation-duration: 3s;
+}
+
+.float-badge-2 {
+  animation-duration: 2.5s;
+  animation-delay: 0.5s;
+}
+
+.float-badge-3 {
+  animation-duration: 3.5s;
+  animation-delay: 1s;
+}
+
+.float-badge-4 {
+  animation-duration: 2s;
+  animation-delay: 1.5s;
+}
+
+
+/* gear button on the side of the page */
+
+#settings-toggle {
+  transform: translateY(-50%);
+}
+
+
+/* hamburger button (only shows on small screens) */
+
+.mobile-menu-btn {
+  width: 44px;
+  height: 44px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* the mobile menu is dark by default, so make it light in light mode */
+@media (max-width: 1024px) {
+  html:not(.dark) .nav-links {
+    background: #fffffffa;
+  }
+}
+
+
+/* color circles inside the settings sidebar */
+
+.color-swatch {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.color-swatch:hover {
+  transform: scale(1.1);
+}
+
+.color-swatch.selected {
+  transform: scale(1.1);
+  box-shadow: 0 0 0 3px #94a3b8;
+}
+
+
+/* arrow of the custom select when it is open */
+
+.chevron-open {
+  transform: rotate(180deg);
+}
